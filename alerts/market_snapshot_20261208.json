@@ -1,0 +1,155 @@
+{
+  "timestamp": "2026-12-08T07:02:00.900429",
+  "date": "2026-12-08",
+  "indices": {
+    "S&P 500": {
+      "symbol": "^GSPC",
+      "price": 7222.54,
+      "change_pct": -1.02
+    },
+    "나스닥": {
+      "symbol": "^IXIC",
+      "price": 23826.04,
+      "change_pct": -1.49
+    },
+    "다우": {
+      "symbol": "^DJI",
+      "price": 50420.61,
+      "change_pct": -0.67
+    },
+    "VIX": {
+      "symbol": "^VIX",
+      "price": 23.26,
+      "change_pct": 7.34
+    }
+  },
+  "macro": {
+    "10Y": {
+      "symbol": "^TNX",
+      "price": 5.0,
+      "change_pct": -0.36
+    },
+    "DXY": {
+      "symbol": "DX-Y.NYB",
+      "price": 104.65
+    },
+    "WTI": {
+      "symbol": "CL=F",
+      "price": 81.21
+    },
+    "USD/KRW": {
+      "symbol": "KRW=X",
+      "price": 1312.1,
+      "change_pct": -0.33
+    },
+    "USD/JPY": {
+      "symbol": "JPY=X",
+      "price": 160.35,
+      "change_pct": -0.36
+    },
+    "금": {
+      "symbol": "GC=F",
+      "price": 3802.9
+    }
+  },
+  "sectors": {
+    "XLK": {
+      "symbol": "XLK",
+      "price": 157.23,
+      "change_pct": -2.23
+    },
+    "XLF": {
+      "symbol": "XLF",
+      "price": 56.25,
+      "change_pct": -0.35
+    },
+    "XLE": {
+      "symbol": "XLE",
+      "price": 62.49,
+      "change_pct": -0.67
+    },
+    "XLV": {
+      "symbol": "XLV",
+      "price": 185.34,
+      "change_pct": -0.02
+    },
+    "XLI": {
+      "symbol": "XLI",
+      "price": 166.91,
+      "change_pct": -2.19
+    },
+    "XLRE": {
+      "symbol": "XLRE",
+      "price": 44.19,
+      "change_pct": -0.38
+    },
+    "XLP": {
+      "symbol": "XLP",
+      "price": 92.45,
+      "change_pct": -0.18
+    },
+    "XLC": {
+      "symbol": "XLC",
+      "price": 109.91,
+      "change_pct": 1.74
+    }
+  },
+  "watchlist": {
+    "NVDA": {
+      "symbol": "NVDA",
+      "price": 130.87,
+      "change_pct": -5.72
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "price": 349.46,
+      "change_pct": 1.04
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "price": 458.57,
+      "change_pct": 1.9
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "price": 287.75,
+      "change_pct": 0.83
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "price": 255.26,
+      "change_pct": 0.29
+    },
+    "META": {
+      "symbol": "META",
+      "price": 650.6,
+      "change_pct": 3.98
+    },
+    "TSLA": {
+      "symbol": "TSLA",
+      "price": 368.12,
+      "change_pct": -10.36
+    },
+    "TSM": {
+      "symbol": "TSM",
+      "price": 340.8,
+      "change_pct": -4.91
+    },
+    "AVGO": {
+      "symbol": "AVGO",
+      "price": 310.22,
+      "change_pct": -2.19
+    },
+    "AMD": {
+      "symbol": "AMD",
+      "price": 428.69,
+      "change_pct": -4.98
+    }
+  },
+  "earnings": [],
+  "_meta": {
+    "total_symbols": 28,
+    "success": 28,
+    "failed": 0
+  }
+}
